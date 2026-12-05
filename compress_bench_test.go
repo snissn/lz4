@@ -10,8 +10,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/pierrec/lz4/v4"
-	"github.com/pierrec/lz4/v4/internal/benchdata"
+	"github.com/snissn/lz4/v4"
+	"github.com/snissn/lz4/v4/internal/benchdata"
 )
 
 // The benchmarks and golden test below compress the benchdata corpus as

@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/pierrec/lz4/v4"
+	"github.com/snissn/lz4/v4"
 )
 
 func Example() {

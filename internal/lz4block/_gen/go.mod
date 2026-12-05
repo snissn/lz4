@@ -1,4 +1,4 @@
-module github.com/pierrec/lz4/v4/internal/lz4block/_gen
+module github.com/snissn/lz4/v4/internal/lz4block/_gen
 
 go 1.22
 

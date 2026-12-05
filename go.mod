@@ -1,4 +1,4 @@
-module github.com/pierrec/lz4/v4
+module github.com/snissn/lz4/v4
 
 go 1.22
 

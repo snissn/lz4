@@ -9,7 +9,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/pierrec/lz4/v4"
+	"github.com/snissn/lz4/v4"
 )
 
 // The Silesia corpus is too big to commit. testdata/fetch_silesia.sh fetches

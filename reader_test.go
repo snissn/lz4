@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/pierrec/lz4/v4"
+	"github.com/snissn/lz4/v4"
 )
 
 func _o(s ...lz4.Option) []lz4.Option {

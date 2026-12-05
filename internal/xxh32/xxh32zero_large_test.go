@@ -5,7 +5,7 @@ package xxh32_test
 import (
 	"testing"
 
-	"github.com/pierrec/lz4/v4/internal/xxh32"
+	"github.com/snissn/lz4/v4/internal/xxh32"
 )
 
 // TestZeroLargeInput covers inputs whose length does not fit in 32 bits.

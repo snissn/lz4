@@ -5,7 +5,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/pierrec/lz4/v4/internal/lz4block"
+	"github.com/snissn/lz4/v4/internal/lz4block"
 )
 
 // Runs of zeros of varying lengths, then one run longer than the window.

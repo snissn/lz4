@@ -5,7 +5,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/pierrec/lz4/v4"
+	"github.com/snissn/lz4/v4"
 )
 
 // buildRLE returns a byte slice of n bytes consisting of 32 random-ish bytes

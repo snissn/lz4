@@ -28,8 +28,8 @@ package lz4
 import (
 	"fmt"
 
-	"github.com/pierrec/lz4/v4/internal/lz4block"
-	"github.com/pierrec/lz4/v4/internal/lz4errors"
+	"github.com/snissn/lz4/v4/internal/lz4block"
+	"github.com/snissn/lz4/v4/internal/lz4errors"
 )
 
 func _() {

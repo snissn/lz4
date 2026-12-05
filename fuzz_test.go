@@ -12,7 +12,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/pierrec/lz4/v4"
+	"github.com/snissn/lz4/v4"
 )
 
 // The fuzzers for frames; those for blocks are in internal/lz4block. See

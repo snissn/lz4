@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pierrec/lz4/v4/internal/lz4block"
+	"github.com/snissn/lz4/v4/internal/lz4block"
 )
 
 // testdata/ccompat.golden and ccompathc.golden hold digests of the output of

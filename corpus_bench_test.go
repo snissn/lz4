@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/pierrec/lz4/v4"
+	"github.com/snissn/lz4/v4"
 )
 
 // BenchmarkCorpus decodes each file in the directory named by LZ4_CORPUS

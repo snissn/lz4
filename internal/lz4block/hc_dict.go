@@ -4,7 +4,7 @@ import (
 	"encoding/binary"
 	"math"
 
-	"github.com/pierrec/lz4/v4/internal/lz4errors"
+	"github.com/snissn/lz4/v4/internal/lz4errors"
 )
 
 // hcDict holds a dictionary and the HC tables with its positions inserted,

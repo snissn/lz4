@@ -11,8 +11,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/pierrec/lz4/v4"
-	"github.com/pierrec/lz4/v4/internal/xxh32"
+	"github.com/snissn/lz4/v4"
+	"github.com/snissn/lz4/v4/internal/xxh32"
 )
 
 // The tests in this file check that the frame reader handles boundary
